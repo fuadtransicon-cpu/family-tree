@@ -1,0 +1,6 @@
+{
+  "name": "Remix: Ascent - Interactive Family Tree",
+  "description": "A modern, interactive family tree application with specialized views for administrators and viewers. Features a dynamic d3-powered graph, relationship management, and a polished dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
